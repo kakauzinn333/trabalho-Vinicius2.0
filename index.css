@@ -1,0 +1,120 @@
+.side {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: 480px;;
+  background-size: cover; 
+  background-position: center;
+  background-repeat:no-repeat ;
+  background-attachment: scroll;
+  filter: brightness(0.85);
+  z-index: 0;
+}
+body {
+  color: rgb(255, 255, 255);
+  font-size: 20px;
+  text-align: center;
+  font-family: "Bebas Neue", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 100%;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(27, 27, 27);
+  overflow-x: hidden;
+  margin:0; padding:0; width:100%;"
+}
+
+header ul {
+  display: flex;
+  list-style: none;
+  gap: 50px;
+}
+
+header ul li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+header ul li a:hover {
+  color: rgb(255, 115, 0);
+}
+button {
+  padding: 7px 15px;
+  font-size: larger;
+  background-color: aliceblue;
+  border-radius: 10px;
+}
+dialog {
+  background-color: rgb(255, 115, 0);
+}
+footer {
+  text-align: left;
+  font-size: small;
+  padding-top: 50px;
+}
+summary {
+  cursor: pointer;
+}
+
+header {
+  position: static;
+  top: 0;
+  font-size: x-large;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  position: sticky;
+  box-shadow: 0 4px 8px rgb(0, 0, 0, 0.5);
+  z-index: 9999;
+  width: 100%;
+  overflow-block: visible;
+}
+header nav {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 15px 50px;
+}
+header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url(download.jpg) center/contain;
+  background-size: cover;
+  filter: blur(3px);
+  transform: scale(1.1);
+  z-index: -1;
+  transition: inherit;
+  margin: 0;
+  padding: 0;
+  background-repeat: no-repeat;
+}
+
+.left {
+  left: 0;
+  background-image: url("png-transparent-god-of-war-iii-god-of-war-ascension-god-of-war-chains-of-olympus-battle-video-game-fictional-character-desktop-wallpaper\ \(2\).png");
+}
+.right {
+  right: 0;
+  background-image: url("imgbin_29a16e56198f45ef9d732f4a5698ec23.png");
+}
+main {
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  min-height: 200vh;
+  margin: 50px auto;
+  padding: 20px;
+  background: rgba(18, 18, 20, 0.6);
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+}
